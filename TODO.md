@@ -1,0 +1,10 @@
+# Muscle Power — estado das entregas
+
+- [x] **Vitrine responsiva e navegação:** concluída. Loja em português com identidade fitness escura, verde-limão e estética editorial inspirada no exemplo Berzerk; links Início, Produtos, Sobre nós, Contatos e contador do carrinho, com menu móvel.
+- [x] **Banner principal de promoção:** concluído com a imagem fornecida pelo usuário, mensagem da campanha mantida, chamada para Slim Fit e Oversized e botão para o catálogo.
+- [x] **Catálogo em JSON:** concluído em `data/products.json`, sem banco de dados. Filtros Camisas, Suplementação e Máquinas; Slim Fit e Oversized por R$ 65,00, tamanhos P/M/G/GG, descrições solicitadas e itens demonstrativos adicionais.
+- [x] **Carrinho interativo:** concluído com gaveta lateral, contador, alteração de quantidades, remoção, total automático e confirmação simulada. Persistência local via `localStorage`; não há pagamento ou backend.
+- [x] **Sobre e contexto da marca:** concluído com práticas sustentáveis, expansão de máquinas para suplementos e roupas, atenção a durabilidade/costuras e valorização da equipe de produção; o pico Black Friday é apresentado como aumento aproximado de 200% na demanda, sem afirmar contratações realizadas.
+- [x] **Painel informativo da campanha:** concluído com 96.000 peças, preço médio de R$ 65, custo por peça de R$ 32, lucro bruto de R$ 3.168.000, lucro final de R$ 2.930.500, adicional de R$ 50 por funcionário a cada 5.000 peças, 250 funcionários e R$ 12.500 por meta. A diferença de R$ 237.500 aparece como 19 metas de R$ 12.500, identificada como cálculo derivado dos valores informados.
+- [x] **Contato:** concluído com formulário Nome/E-mail/Assunto/Mensagem, validação básica e confirmação visual. E-mail `suporte@musclepower.example`, WhatsApp e redes são demonstrações; o formulário não envia dados.
+- [ ] **Entrega no repositório existente:** código e mídia implementados; falta criar/push do commit autorizado para `vitor-sa11/muscle-power` na branch `master` e salvar checkpoint do Preview, sem publicar site em produção.

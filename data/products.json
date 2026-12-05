@@ -1,0 +1,70 @@
+[
+  {
+    "id": "slim-fit-performance",
+    "name": "Camiseta Slim Fit",
+    "category": "camisetas",
+    "label": "ROUPAS / SLIM FIT",
+    "description": "Tecido leve e respirável com caimento ajustado, feito para treinos intensos e corridas.",
+    "price": 65,
+    "image": "/images/slim-fit.jpg",
+    "imageAlt": "Atleta usando camiseta esportiva durante o treino",
+    "badge": "PERFORMANCE",
+    "sizes": ["P", "M", "G", "GG"]
+  },
+  {
+    "id": "oversized-core",
+    "name": "Camiseta Oversized",
+    "category": "camisetas",
+    "label": "ROUPAS / OVERSIZED",
+    "description": "Tecido encorpado, costura reforçada e modelagem ampla para treinar ou usar no dia a dia.",
+    "price": 65,
+    "image": "/images/oversized.jpg",
+    "imageAlt": "Camiseta preta de modelagem oversized em composição de moda",
+    "badge": "CAIMENTO AMPLO",
+    "sizes": ["P", "M", "G", "GG"]
+  },
+  {
+    "id": "whey-protein",
+    "name": "Whey Protein",
+    "category": "suplementos",
+    "label": "SUPLEMENTAÇÃO / PROTEÍNA",
+    "description": "Proteína em pó para completar a rotina de alimentação e treino. Produto ilustrativo.",
+    "price": 189.9,
+    "image": "/images/whey.jpg",
+    "imageAlt": "Pote de proteína em pó e acessórios de academia",
+    "badge": "ROTINA DE TREINO"
+  },
+  {
+    "id": "creatina-monohidratada",
+    "name": "Creatina Monohidratada",
+    "category": "suplementos",
+    "label": "SUPLEMENTAÇÃO / PERFORMANCE",
+    "description": "Item demonstrativo para complementar o catálogo de suplementação Muscle Power.",
+    "price": 89.9,
+    "image": "/images/creatina.jpg",
+    "imageAlt": "Shaker e suplemento em ambiente de academia",
+    "badge": "TREINO / FOCO"
+  },
+  {
+    "id": "power-rack",
+    "name": "Power Rack Compact",
+    "category": "maquinas",
+    "label": "EQUIPAMENTOS / FORÇA",
+    "description": "Estrutura demonstrativa para treino de força em estúdios e espaços de treino.",
+    "price": 1299.9,
+    "image": "/images/rack.jpg",
+    "imageAlt": "Estrutura de equipamentos de força em uma academia",
+    "badge": "LINHA DE MÁQUINAS"
+  },
+  {
+    "id": "kit-halteres",
+    "name": "Kit Halteres Ajustáveis",
+    "category": "maquinas",
+    "label": "EQUIPAMENTOS / CASA",
+    "description": "Par demonstrativo de halteres para compor um espaço versátil de treino.",
+    "price": 249.9,
+    "image": "/images/halteres.jpg",
+    "imageAlt": "Pesos de musculação em academia com iluminação escura",
+    "badge": "TREINO EM CASA"
+  }
+]
