@@ -1,2 +1,5 @@
 import Storefront from "../Storefront";
-export default function Page() { return <Storefront page="about" />; }
+
+export default function AboutPage() {
+  return <Storefront page="about-story" />;
+}

@@ -4,6 +4,7 @@
 import Image from "next/image";
 import { useEffect, useMemo, useState, type FormEvent } from "react";
 import catalog from "@/data/products.json";
+import AboutScrollStory from "./about/AboutScrollStory";
 
 type Category = "camisetas" | "suplementos" | "maquinas";
 type Product = {
@@ -116,7 +117,7 @@ function ProductCard({
   );
 }
 
-export default function Storefront({ page = "home" }: { page?: "home" | "products" | "about" | "contact" }) {
+export default function Storefront({ page = "home" }: { page?: "home" | "products" | "about" | "contact" | "about-story" }) {
   const [category, setCategory] = useState<"todas" | Category>("todas");
   const [query, setQuery] = useState("");
   const [cart, setCart] = useState<CartLine[]>([]);
@@ -391,6 +392,7 @@ export default function Storefront({ page = "home" }: { page?: "home" | "product
           <div className="contact-faq"><p className="eyebrow"><span className="lime-line" /> DÚVIDAS FREQUENTES</p><h2>Antes de chamar.</h2><details><summary>Como escolher o tamanho?</summary><p>Confira as medidas da peça e compare com uma camiseta que vista bem.</p></details><details><summary>Qual é o prazo de envio?</summary><p>Esta loja é demonstrativa. Em uma loja ativa, o prazo aparece no checkout.</p></details><details><summary>Como solicitar uma troca?</summary><p>Entre em contato com a equipe e informe seu pedido e o motivo da solicitação.</p></details></div>
         </section>
       </main>
+      {page === "about-story" && <AboutScrollStory />}
 
       <footer className="site-footer">
         <a href="/" className="brand-lockup footer-brand" aria-label="Muscle Power, voltar ao início"><span className="brand-mark">M<span>P</span></span><span className="brand-name">MUSCLE<span>POWER</span></span></a>
