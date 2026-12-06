@@ -1,1 +1,1 @@
-{"routes":[{"path":"/","title":"Muscle Power — Loja"}]}
+{"routes":[{"path":"/","title":"Início"},{"path":"/products","title":"Produtos"},{"path":"/about","title":"Sobre nós"},{"path":"/contact","title":"Contatos"}]}

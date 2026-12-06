@@ -355,3 +355,50 @@ button { color: inherit; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
 }
+
+/* Páginas independentes e catálogo com navegação lateral */
+.main-nav a[aria-current="page"] { color: var(--lime); }
+.catalog-section { display: flow-root; }
+.catalog-controls { width: 205px; float: left; display: flex; align-items: stretch; flex-direction: column; justify-content: flex-start; padding: 33px 18px 0 0; }
+.filter-list { flex-direction: column; align-items: stretch; }
+.filter-pill { display: flex; justify-content: space-between; text-align: left; }
+.search-field { width: 100%; }
+.catalog-section .product-grid, .catalog-section .empty-results { margin-left: 225px; }
+.catalog-footnote { clear: both; }
+.contact-section { grid-template-columns: 1fr .92fr; }
+.contact-faq { grid-column: 1 / -1; margin-top: 20px; }
+.contact-faq h2 { margin: 0 0 22px; font-size: clamp(34px, 4vw, 52px); }
+.contact-faq details { border-top: 1px solid var(--line); padding: 17px 0; }
+.contact-faq summary { cursor: pointer; color: var(--ink); font-size: 13px; }
+.contact-faq details p { color: var(--muted); font-size: 11px; line-height: 1.7; }
+.shirt-story { min-height: 230px; display:flex; align-items:center; justify-content:center; flex-direction:column; margin-bottom:25px; background:radial-gradient(ellipse at center,#26351a 0,#111411 58%,#090b09 100%); overflow:hidden; }
+.shirt-silhouette { width:140px; height:160px; display:grid; place-items:center; color:var(--lime); font-weight:900; font-size:25px; background:linear-gradient(155deg,#363b32,#171a16); clip-path:polygon(27% 0,42% 8%,58% 8%,73% 0,100% 18%,84% 39%,74% 31%,80% 100%,20% 100%,26% 31%,16% 39%,0 18%); filter:drop-shadow(0 0 24px #c8f16644); animation: shirt-float 5s ease-in-out infinite; }
+.shirt-story p { color:var(--lime); font-size:8px; letter-spacing:.18em; }
+@keyframes shirt-float { 50% { transform:translateY(-9px) rotate(2deg); } }
+@media(max-width:720px) { .catalog-controls { width:100%; float:none; padding-right:0; } .filter-list { flex-direction:row; } .catalog-section .product-grid,.catalog-section .empty-results { margin-left:0; } .contact-faq { grid-column:auto; } }
+@media(prefers-reduced-motion:reduce) { .shirt-silhouette { animation:none; } }
+
+/* Páginas independentes */
+.main-nav a[aria-current="page"] { color: var(--lime); }
+main[data-page="home"] > :not(.hero-section):not(.trust-strip):not(.collection-callout) { display:none; }
+main[data-page="products"] > :not(.catalog-section) { display:none; }
+main[data-page="about"] > :not(.about-section):not(.campaign-section) { display:none; }
+main[data-page="contact"] > :not(.contact-section) { display:none; }
+.catalog-section { display:flow-root; }
+.catalog-controls { width:205px; float:left; display:flex; flex-direction:column; align-items:stretch; padding:33px 18px 0 0; }
+.filter-list { flex-direction:column; align-items:stretch; }
+.filter-pill { display:flex; justify-content:space-between; text-align:left; }
+.search-field { width:100%; }
+.catalog-section .product-grid,.catalog-section .empty-results { margin-left:225px; }
+.catalog-footnote { clear:both; }
+.contact-faq { grid-column:1/-1; margin-top:24px; }
+.contact-faq h2 { margin:0 0 20px; font-size:clamp(34px,4vw,52px); }
+.contact-faq details { padding:17px 0; border-top:1px solid var(--line); }
+.contact-faq summary { cursor:pointer; font-size:13px; }
+.contact-faq details p { color:var(--muted); font-size:11px; line-height:1.7; }
+.shirt-story { min-height:230px; display:flex; align-items:center; justify-content:center; flex-direction:column; margin-bottom:24px; background:radial-gradient(ellipse at center,#26351a,#111411 58%,#090b09); }
+.shirt-silhouette { width:140px; height:160px; display:grid; place-items:center; color:var(--lime); font-weight:900; font-size:25px; background:linear-gradient(155deg,#363b32,#171a16); clip-path:polygon(27% 0,42% 8%,58% 8%,73% 0,100% 18%,84% 39%,74% 31%,80% 100%,20% 100%,26% 31%,16% 39%,0 18%); animation:shirt-float 5s ease-in-out infinite; }
+.shirt-story p { color:var(--lime); font-size:8px; letter-spacing:.18em; }
+@keyframes shirt-float { 50% { transform:translateY(-8px) rotate(2deg); } }
+@media(max-width:720px) { .catalog-controls { width:auto; float:none; padding-right:0; } .filter-list { flex-direction:row; } .catalog-section .product-grid,.catalog-section .empty-results { margin-left:0; } .contact-faq { grid-column:auto; } }
+@media(prefers-reduced-motion:reduce) { .shirt-silhouette { animation:none; } }
